@@ -3,6 +3,7 @@ prd.md
 
 # Compiled binary
 voicebridge
+*.exe
 
 # macOS
 .DS_Store

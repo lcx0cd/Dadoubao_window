@@ -116,8 +116,9 @@ func main() {
 	}()
 
 	// 启动服务器
-	log.Printf("🌐 HTTP 服务器运行在 :%d\n", port)
-	if err := http.ListenAndServe(fmt.Sprintf(":%d", port), nil); err != nil {
+	address := fmt.Sprintf("0.0.0.0:%d", port)
+	log.Printf("🌐 HTTP 服务器运行在 %s\n", address)
+	if err := http.ListenAndServe(address, nil); err != nil {
 		log.Fatal("❌ 服务器启动失败:", err)
 	}
 }
